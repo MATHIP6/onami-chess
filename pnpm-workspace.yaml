@@ -1,3 +1,4 @@
 ignoredBuiltDependencies:
   - sharp
+  - stockfish
   - unrs-resolver
